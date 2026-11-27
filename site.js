@@ -45,6 +45,14 @@ document.addEventListener('DOMContentLoaded', function () {
     return b;
   }
 
+  // Static swatches (the palette library) copy the hex in data-copy.
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var hex = b.getAttribute('data-copy'), done = function () { say(hex + ' copied'); };
+      if (navigator.clipboard) navigator.clipboard.writeText(hex).then(done, done); else done();
+    });
+  });
+
   // A new palette on every visit: one of the site's frames, read by the app's own extractor
   // (palettes.js, made by Marketing/tools/site-palettes.py).
   var palettes = window.PALETTES || [];

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Get a Color Palette from a Photo on iPhone (Hex, RGB, Paint Codes) · Paletto</title>
+  <meta name="description" content="Three ways to pull the colors out of a photo on iPhone or iPad, with hex, RGB and paint codes: Paletto, Procreate and free web tools. Why averaging loses accent colors, and how to keep them.">
+  <link rel="canonical" href="https://getpaletto.com/color-palette-from-photo.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to get a color palette from a photo on iPhone">
+  <meta property="og:description" content="Pull the colors out of any photo, with hex, RGB and paint codes, and keep the faint accents.">
+  <meta property="og:url" content="https://getpaletto.com/color-palette-from-photo.html">
+  <meta property="og:image" content="https://getpaletto.com/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="apple-itunes-app" content="app-id=6827217518">
+  <link rel="icon" href="favicon-192.png?v=1" sizes="192x192" type="image/png">
+  <link rel="icon" href="favicon-96.png?v=1" sizes="96x96" type="image/png">
+  <link rel="icon" href="favicon-32.png?v=3" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+  <link rel="stylesheet" href="style.css?v=202611280053">
+  <script src="palettes.js?v=202611280053"></script>
+  <script src="site.js?v=202611280053"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to get a color palette from a photo on iPhone",
+    "description": "Extract the main colors of a photo on iPhone or iPad, with hex, RGB and paint codes, using Paletto.",
+    "totalTime": "PT1M",
+    "tool": [{ "@type": "HowToTool", "name": "Paletto for iPhone and iPad (free)" }],
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Pick a photo", "text": "Open Paletto and choose a photo from your library or camera, or tap Share in the Photos app and choose Paletto." },
+      { "@type": "HowToStep", "position": 2, "name": "Let it read the colors", "text": "Paletto finds four to eight colors that are really in the photo, including small accents, and lists each with its hex code." },
+      { "@type": "HowToStep", "position": 3, "name": "Adjust the palette", "text": "Change the number of colors, lock the ones you want, or tap a swatch and drag on the photo to pick a color yourself." },
+      { "@type": "HowToStep", "position": 4, "name": "Copy or export", "text": "Tap a swatch to copy its HEX, RGB, HSL, CMYK or OKLCH code and see the nearest RAL paint, or save the photo framed with its palette." }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "How do I find the hex code of a color in a photo on iPhone?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Open the photo in a color-picker app such as Paletto, tap a swatch and drag on the photo to the spot you want. Paletto shows that color's hex code, plus RGB, HSL, CMYK and OKLCH, and copies it with a tap." } },
+      { "@type": "Question", "name": "Why does my palette come out gray or muddy?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Many tools shrink the photo by averaging neighboring pixels, or average colors into clusters, which blends small or pale accents into the colors around them. A pale blue sky next to gray rock turns gray. Paletto samples real pixels and keeps each hue family separate, so every swatch is a color that is actually in the photo." } },
+      { "@type": "Question", "name": "Can I find a paint color from a photo?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Paletto matches every swatch to the nearest RAL Classic paint and the nearest named web color. Screens and photos shift color, so take the RAL code to a paint shop and compare it against a physical chip before buying." } },
+      { "@type": "Question", "name": "How do I get a photo's palette into Procreate?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Procreate can make a palette from a photo itself (in Palettes, tap + and choose New from Photos). To pick the exact colors first, Paletto Pro exports a Procreate .swatches file that opens straight into Procreate, and every plan exports Adobe .ase." } },
+      { "@type": "Question", "name": "Is there a free way to get a color palette from a photo?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Paletto is free on iPhone and iPad, including four to eight colors, every color code and RAL matches. Free web tools such as Adobe Color's Extract Theme and Coolors' image picker also work in a browser." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="wordmark" href="./" aria-label="paletto."><span>p</span><span>a</span><span>l</span><span>e</span><span>t</span><span>t</span><span>o</span><span>.</span></a>
+    <nav>
+      <a class="hide-sm" href="palettes.html">Palettes</a>
+      <a href="./#pro">Pro</a>
+      <a class="button small when-live" data-store href="#">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main class="page guide">
+  <article class="wrap narrow">
+    <div class="strip" aria-hidden="true" data-palette-strip><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <h1>How to get a color palette from a photo on iPhone</h1>
+    <p class="muted">By Andreas Toh, who makes Paletto · Updated 27 November 2026</p>
+
+    <p class="answer">To get a color palette from a photo on iPhone, open the photo in a palette app such as <a href="./">Paletto</a> (free). It reads four to eight colors that are really in the photo, lists each with its hex code, and copies the code with a tap. Procreate and free web tools like Adobe Color also extract palettes; the difference is whether small, pale accent colors survive.</p>
+
+    <h2>Step by step with Paletto</h2>
+    <ol>
+      <li><b>Pick a photo.</b> From your library or the camera, or from the Photos app: tap Share, then Paletto.</li>
+      <li><b>Let it read the colors.</b> Four to eight swatches appear under the photo, sorted light to dark or by hue.</li>
+      <li><b>Make it yours.</b> Lock the colors you love and shuffle the rest, or tap a swatch and drag on the photo to pick a spot yourself.</li>
+      <li><b>Copy or export.</b> Tap a swatch for its HEX, RGB, HSL, CMYK and OKLCH codes and the nearest RAL Classic paint. Save the photo framed with its palette, sized for Instagram or a 300&nbsp;dpi print.</li>
+    </ol>
+
+    <h2>Why palettes come out gray</h2>
+    <p>Most palette tools shrink the photo first by averaging neighboring pixels, then group the colors and report each group's average. Both steps blend. A thin line of pale blue sky over gray granite becomes one more gray; a single red door in a white street disappears.</p>
+    <p>Paletto avoids both blends. It samples real pixels instead of averaged ones, keeps hues apart so a pale blue never merges with a gray, and checks which color families the photo contains before it chooses. If a hue is in the photo but not yet in the palette, it replaces the weakest pick. Every swatch is then snapped to the most vivid real color in its group, so it is a color you can find in the picture, not a mix of two.</p>
+    <p>You can see the result in the <a href="palettes.html">travel palette library</a>: the ice blues of Jökulsárlón and the faint pinks of a Santorini sunset survive next to the big colors.</p>
+
+    <h2>Three ways compared</h2>
+    <table>
+      <thead><tr><th></th><th>Paletto</th><th>Procreate</th><th>Web tools (Adobe Color, Coolors)</th></tr></thead>
+      <tbody>
+        <tr><th>Works on</th><td>iPhone, iPad</td><td>iPad (Procreate Pocket on iPhone)</td><td>Any browser</td></tr>
+        <tr><th>Price</th><td>Free; Pro optional</td><td>Paid app</td><td>Free</td></tr>
+        <tr><th>Color codes</th><td>HEX, RGB, HSL, CMYK, OKLCH</td><td>HEX, RGB, HSB</td><td>HEX, RGB and more</td></tr>
+        <tr><th>Paint match</th><td>Nearest RAL Classic</td><td>No</td><td>No</td></tr>
+        <tr><th>Photo stays on device</th><td>Yes, always</td><td>Yes</td><td>Uploaded to the site</td></tr>
+        <tr><th>Frames the photo</th><td>Yes, with its palette, to print at 300&nbsp;dpi</td><td>No</td><td>No</td></tr>
+        <tr><th>Exports</th><td>Procreate .swatches (Pro), Adobe .ase, CSS, Tailwind, SwiftUI, JSON</td><td>.swatches</td><td>.ase, CSS and others</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">Procreate and the web tools are good choices if you already use them. Details as of November 2026; check each app for changes.</p>
+
+    <h2>Questions</h2>
+    <details open><summary>How do I find the hex code of one color in a photo?</summary><p>In Paletto, tap a swatch and drag on the photo to the spot you want. The swatch takes that color, with its hex, RGB, HSL, CMYK and OKLCH codes, and a tap copies it.</p></details>
+    <details><summary>Can I find a paint color from a photo?</summary><p>Paletto matches every swatch to the nearest RAL Classic paint and named web color. Screens and photos shift color, so compare the RAL code against a physical chip at the paint shop before buying.</p></details>
+    <details><summary>How do I get a photo's palette into Procreate?</summary><p>Procreate can build a palette from a photo itself: in Palettes, tap + and choose New from Photos. To choose the exact colors first, Paletto Pro exports a Procreate .swatches file that opens straight into Procreate.</p></details>
+    <details><summary>Is it free?</summary><p>Yes. Paletto's free plan has four to eight colors, every color code, RAL and web matches, and the Classic frame. Pro adds themed frames, print sizes, boards of several photos and designer exports.</p></details>
+    <details><summary>Are my photos uploaded?</summary><p>No. Paletto reads colors on your iPhone or iPad. There are no accounts, ads, analytics or servers.</p></details>
+
+    <div class="card cta-card">
+      <h2>Try it on your own photo</h2>
+      <p>Paletto is free on iPhone and iPad with iOS 17.4 or later.</p>
+      <a class="button accent when-live" data-store href="#">Download on the App Store</a>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="wordmark" href="./" aria-label="paletto." style="font-size:22px"><span>p</span><span>a</span><span>l</span><span>e</span><span>t</span><span>t</span><span>o</span><span>.</span></a>
+    <a href="palettes.html">Palettes</a>
+    <a href="color-palette-from-photo.html">Guide</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="https://instagram.com/getpaletto">Instagram</a>
+    <span class="right">© 2026 Andreas Toh</span>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
